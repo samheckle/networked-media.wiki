@@ -1,7 +1,10 @@
 # NETWORKED MEDIA (IMNY-UT 223)
 Sam Heckle
+
 sam.heckle@nyu.edu
+
 NYU IMA Spring 2023
+
 12:20 PM - 1:50 PM Tu Th 
 
 ***
