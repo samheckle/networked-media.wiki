@@ -1,6 +1,6 @@
 # NETWORKED MEDIA (IMNY-UT 223)
 
-#### instructor
+**instructor**
 
 sam heckle (they/she)
 [sam.heckle@nyu.edu](mailto:sam.heckle@nyu.edu)
@@ -11,7 +11,7 @@ NYU IMA Spring 2023
 
 [office hours](https://calendar.google.com/calendar/u/0/selfsched?sstoken=UUZUZ0xFTjEyYmVIfGRlZmF1bHR8Yzg5N2EzOGQ2MGVmNWJiODkwZTliNTM1NmIyMzQ5NTQ)
 
-#### ga
+**ga**
 
 
 ***
@@ -23,3 +23,4 @@ NYU IMA Spring 2023
 
 # OTHER IMPORTANT LINKS
 * [anonymous feedback form](https://forms.gle/EeFdQNaGe9aQqr229)
+* [itp and ima code of conduct](https://itpnyu.github.io/ITP-IMA-Code-of-Conduct/)
