@@ -18,3 +18,8 @@ NYU IMA Spring 2023
 
 # TABLE OF CONTENTS
 1. [syllabus](https://github.com/samheckle/networked-media/wiki/Syllabus)
+
+*** 
+
+# OTHER IMPORTANT LINKS
+* [anonymous feedback form](https://forms.gle/EeFdQNaGe9aQqr229)
