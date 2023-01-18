@@ -24,3 +24,9 @@ NYU IMA Spring 2023
 # OTHER IMPORTANT LINKS
 * [anonymous feedback form](https://forms.gle/EeFdQNaGe9aQqr229)
 * [itp and ima code of conduct](https://itpnyu.github.io/ITP-IMA-Code-of-Conduct/)
+
+***
+
+# MISC RESOURCES
+* https://wizardzines.com/
+* https://itp.nyu.edu/networks/
