@@ -1,3 +1,7 @@
+Submit your reading responses [here](https://docs.google.com/spreadsheets/d/1oC_Zq51KFpeAeuyOwYJofcDIlGZr0Y8hBEf1uHysv5Q/edit?usp=sharing)
+
+***
+
 # Week 2
 ## Session 3 01/31/23
 * Olia Lialina, [A Vernacular Web, Part I](http://art.teleportacia.org/observation/vernacular/)
