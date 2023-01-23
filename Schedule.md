@@ -82,7 +82,8 @@
 ### Assignment
 **Due Session #9**
 * Reading responses
-
+**Due Session #11**
+* Community Research 
 **Due Session #13**
 * Project #3, Homepage for a Community: Research the community you want to build the homepage for. Start designing your website, and post on your sitemap and wireframes on the class blog.
 
@@ -90,7 +91,6 @@
 # Week 5
 ## Session 9 02/21/23
 **Overview**
-* Discuss community homepage research
 * Reading discussion
 * Server Introduction with Node
 ### Assignment
@@ -100,6 +100,7 @@
 * Olia Lialina, [Rich User Experience, UX and the Desktopization of War](http://contemporary-home-computing.org/RUE/)
 ## Session 10 02/23/23
 **Overview**
+* Discuss community homepage research
 * Express and templating
 ### Assignment
 **Due Session #11**
