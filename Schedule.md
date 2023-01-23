@@ -6,7 +6,7 @@
 * Lecture - History of Web
 * Demo - Basic HTML
 ### Assignment
-**Due Session #3**
+**Due Session #3**  
 1. Read and respond:
 * Olia Lialina, [A Vernacular Web, Part I](http://art.teleportacia.org/observation/vernacular/)
 * Olia Lialina, [A Vernacular Web, Part II](http://contemporary-home-computing.org/vernacular-web-2/)
@@ -21,7 +21,7 @@
 * Demo - Digital Ocean Droplets, Git, and Command Line
 * Project #1 
 ### Assignment
-**Due Session #4**
+**Due Session #4**  
 * Project #1 - Hypertext
 ***
 # Week 2
@@ -30,19 +30,23 @@
 * Reading Discussion & In-class Exercise
 * More HTML and CSS intro
 ### Assignment
-**Due Session #5**
+**Due Session #5**  
 1. Read and respond:
 * Octavia Butler & Samuel Delany in conversation, [The Value of Literacy](https://www.blackhistory.mit.edu/archive/transcript-octavia-butler-and-samuel-delany-1998)
-* Wendy Chun, [The Digital Ephemeral](https://arena-attachments.s3.amazonaws.com/14824958/1fa6a1f044fd6eea7bde0f131dc6e268.pdf?1642897047)
-2. Project #1 due Session #4
+* Wendy Chun, [The Digital Ephemeral](https://arena-attachments.s3.amazonaws.com/14824958/1fa6a1f044fd6eea7bde0f131dc6e268.pdf?1642897047)  
+
+**Due Session #4**
+* Project #1 
 ## Session 4 02/02/23
 **Overview**  
 * Review Project #1
 * Intro to DOM
 * Discuss Project #2
 ### Assignment
-**Due Session #5**
+**Due Session #5**  
 1. Project #2 Concept Idea
+2. Reading responses  
+
 **Due Session #7**
 1. Project #2
 
@@ -53,64 +57,217 @@
 * Reading Discussion
 * Time in Javascript
 ### Assignment
+**Due Session #7**  
+* Work on Project #2! 
 ## Session 6 02/09/23
 **Overview**  
+* Browser interactivity (mouse & keyboard events)
 ### Assignment
-* Work on Project #2! Due Session #7
+**Due Session #7**  
+* Work on Project #2!
 
 ***
 # Week 4
 ## Session 7 02/14/23
+**Overview**  
+* Project #2 Critique and Review
+### Assignment
+**Due Session #9**  
+1. Read and respond:
+* Frank Chimero, [The Web’s Grain](https://frankchimero.com/blog/2015/the-webs-grain/)
 ## Session 8 02/16/23
+**Overview**
+* End-to-end design process
+* Grid layouts
+### Assignment
+**Due Session #9**
+* Reading responses
+
+**Due Session #13**
+* Project #3, Homepage for a Community: Research the community you want to build the homepage for. Start designing your website, and post on your sitemap and wireframes on the class blog.
 
 ***
 # Week 5
 ## Session 9 02/21/23
+**Overview**
+* Discuss community homepage research
+* Reading discussion
+* Server Introduction with Node
+### Assignment
+**Due Session #11**
+1. Read and Respond:
+* American Artist, [Black Gooey Universe](https://unbag.net/end/black-gooey-universe)
+* Olia Lialina, [Rich User Experience, UX and the Desktopization of War](http://contemporary-home-computing.org/RUE/)
 ## Session 10 02/23/23
+**Overview**
+* Express and templating
+### Assignment
+**Due Session #11**
+* Reading responses
+
+**Due Session #13**
+* Work on Project #3! 
 
 ***
 # Week 6
 ## Session 11 02/28/23
+**Overview**
+* Reading discussion
+* Express templates continued
+### Assignment
+**Due Session #13**
+* Work on Project #3!
 ## Session 12 03/02/23
+**Overview**
+* POST requests
+* Project #3 Technical AMA
+### Assignment
+**Due Session #13**
+* Work on Project #3!
 
 ***
-# Week 7
+# Week 7 (midterms)
 ## Session 13 03/07/23
+**Overview**
+* Project #3 Critique and Review
+### Assignment
+* None! Unless you want a head start on the readings.
 ## Session 14 03/09/23
+**Overview**
+* Project #3 Critique and Review
+### Assignment
+**Due Session #15**
+1. Read and Respond:
+* Christina Xu, [Bullet Time](https://logicmag.io/china/bullet-time/)
+* Tarleton Gillespie, [The Scale Is Just Unfathomable](https://logicmag.io/scale/the-scale-is-just-unfathomable/)
 
 ***
 # Week 8
-## Session 17 03/21/23
-## Session 18 03/23/23
+## Session 15 03/21/23
+**Overview**
+* Reading Discussion
+* Review of technical material
+### Assignment
+**Due Session #17**
+1. Read and Respond:
+* Hito Steyerl, [In Defense of the Poor Image](https://www.e-flux.com/journal/10/61362/in-defense-of-the-poor-image/)
+* Nayantara Ranganathan, [Under A Blood Red Flag](https://logicmag.io/commons/under-a-blood-red-flag/)
+## Session 16 03/23/23
+**Overview**
+* `nedb` databases
+### Assignment
+**Due Session #17**
+* Reading Response
+
+**Due Session #19**
+* Project #4
 
 ***
 # Week 9
-## Session 19 03/28/23
-## Session 20 03/30/23
+## Session 17 03/28/23
+**Overview**
+* Reading Discussion
+* nedb: `update` and `delete`
+### Assignment
+**Due Session #19**
+* Nicole Starosielski, [The Undersea Network](https://blogs.commons.georgetown.edu/engl-711-fall2017/files/2017/08/The-Undersea-Network_Starosielski.pdf) (excerpt)
+* Ingrid Burrington, [Effortless Slippage](https://www.e-flux.com/architecture/dimensions-of-citizenship/178279/effortless-slippage/)
+* Ingrid Burrington, [Effortless Slippage](https://www.e-flux.com/architecture/dimensions-of-citizenship/178279/effortless-slippage/)
+## Session 18 03/30/23
+**Overview**
+* More server side datastores
+### Assignment
+**Due Session #19**
+1. Reading Responses
+2. Project #4
 
 ***
 # Week 10
-## Session 21 04/04/23
-## Session 22 04/06/23
+## Session 19 04/04/23
+**Overview**
+* Reading Discussion
+* Project #4 Critique and Review
+### Assignment
+**Due Session #21**
+* John Perry Barlow, [A Declaration of the Independence of Cyberspace](https://www.eff.org/cyberspace-independence)
+* April Glaser, [Another Network is Possible](https://logicmag.io/bodies/another-network-is-possible/)
+* [Meet the People Building Their Own Internet in Detroit](https://video.vice.com/en_us/video/motherboard-dear-future-people-building-their-own-internet-detroit/59cebd5795073d0905939aeb) Vice (video, optional)
+## Session 20 04/06/23
+**Overview**
+* Cookie and session technical tutorial
+### Assignment
+**Due Session #21**
+1. Reading Responses
+
+**Due Session #22**
+1. Project #5 Concept Ideas (Share 3)
 
 ***
 # Week 11
-## Session 23 04/11/23
-## Session 24 04/13/23
+## Session 21 04/11/23
+**Overview**
+* Reading Discussion
+* User registration and authentication
+### Assignment
+**Due Session #23**
+* Richard Barbrook and Andy Cameron, [The Californian Ideology](https://arena-attachments.s3.amazonaws.com/14592114/c5f597590707072ee524f5c252faf4c6.pdf?1641475747) (excerpt)
+* Shoshana Zuboff, [The Age of Surveillance Capitalism, Chapter 1](https://arena-attachments.s3.amazonaws.com/16000558/ca7ec9746b00ffe28db50d0278a6a72c.pdf?1649627612)
+## Session 22 04/13/23
+**Overview**
+* Ajax?? Maybe??
+* Project #5 Idea Share
+### Assignment
+**Due Session #23**
+* Reading Responses
+
+**Due Session #24**
+* Project #5 Concept Presentation
 
 ***
 # Week 12
-## Session 25 04/18/23
-## Session 26 04/20/23
+## Session 23 04/18/23
+**Overview**
+* Reading Discussion
+* OMDB API
+### Assignment
+**Due Session #25**
+* Everest Pipkin, [I Know a Place](https://pioneerworks.org/broadcast/i-know-a-place-pipkin)
+* Gabriel Nicholas, [The Crypto Family Farm](https://logicmag.io/bodies/the-crypto-family-farm/)
+* Moxie Marlinspike, [My First Impressions of Web3](https://moxie.org/2022/01/07/web3-first-impressions.html)
+
+**Due Session #24**
+* Project #5 Concept Presentation
+## Session 24 04/20/23
+**Overview**
+* Final Project Concept Presentations
+### Assignment
+**Due Session #27**
+* Project #5
 
 ***
 # Week 13
 ## Session 25 04/25/23
+**Overview**
+* Reading Discussion
+* Responsive design lecture
+* Final project check-in
+### Assignment
+**Due Session #27**
+* Project #5
 ## Session 26 04/27/23
+**Overview**
+* Browser animations
+### Assignment
+**Due Session #27**
+* Project #5
 
 ***
 # Week 14
-## Session 25 04/25/23
-## Session 26 04/27/23
+## Session 27 05/02/23
+**Overview**
+* Project #5 Critique and Review
+## Session 28 05/04/23
+**Overview**
+* Project #5 Critique and Review
 
 ***
