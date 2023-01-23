@@ -78,11 +78,7 @@ No reading assignment.
 ***
 # Week 13
 ## Session 25 04/25/23
-* Everest Pipkin, [I Know a Place](https://pioneerworks.org/broadcast/i-know-a-place-pipkin)
-
-***
-# Week 14
-## Session 25 05/02/23
 ‼️ Discussion Leads:
+* Everest Pipkin, [I Know a Place](https://pioneerworks.org/broadcast/i-know-a-place-pipkin)
 * Gabriel Nicholas, [The Crypto Family Farm](https://logicmag.io/bodies/the-crypto-family-farm/)
 * Moxie Marlinspike, [My First Impressions of Web3](https://moxie.org/2022/01/07/web3-first-impressions.html)
