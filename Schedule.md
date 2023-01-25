@@ -13,7 +13,7 @@
 * Jenny Odell, [How To Internet](https://humanparts.medium.com/how-to-internet-6c379e75c8e0)
 2. Email me & Vesper your top 3 choices for discussion lead dates. You can view the topics, assigned readings & schedule [here](https://github.com/samheckle/networked-media/wiki/Discussion-List)
 ### Class Materials
-
+* [Slides](https://docs.google.com/presentation/d/1PjTmWwF5icjGJXH3SsgJCTpCKOfzfKwFse1mi_bsyEg/edit?usp=sharing)
 
 ## Session 2 01/26/23
 **Overview**  
