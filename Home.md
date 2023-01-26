@@ -15,6 +15,7 @@ sam heckle (they/she)
 
 vesper guo  
 [yg2556@nyu.edu](mailto:yg2556@nyu.edu)
+[office hours](https://calendar.google.com/calendar/u/0/selfsched?sstoken=UVA0MjFzd3czSUhwfGRlZmF1bHR8ZDYxZmFjOTQ4OWJiNWIwMGRjZmJhOTBjOGJjODIyMjM)
 
 
 ***
