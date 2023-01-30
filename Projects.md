@@ -46,7 +46,7 @@ Session #7 02/14/23: The project is due, as a website hosted on your Digital Oce
 ***
 
 # Project #3
-**due Session #7 02/14/23**
+**due Session #7 03/07/23**
 
 This is a straightforward project: choose a community you care about and build a website for it. If it helps, you can look at this assignment as your first professional web development gig: your chosen community is a client who has commissioned you to design and develop a public-facing website; specifically, a website that is in line with their ethos and values.
 
