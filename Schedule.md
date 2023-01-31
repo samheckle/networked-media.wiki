@@ -20,6 +20,10 @@
 * Continue HTML
 * Demo - Digital Ocean Droplets, Git, and Command Line
 * Project #1 
+### Class Materials
+* [Slides](https://drive.google.com/file/d/1b-4TenVEoGg0r87x1HOvDVtf_unGzsjb/view)
+* [Intro to HTML](https://github.com/samheckle/networked-media/blob/main/week1/intro_to_html.md)
+* [Setting Up Digital Ocean](https://github.com/samheckle/networked-media/blob/main/week1/web_hosting_digital_ocean.md)
 ### Assignment
 **Due Session #4**  
 * Project #1 - Hypertext
