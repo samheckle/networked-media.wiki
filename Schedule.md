@@ -48,11 +48,14 @@
 * Discuss Project #2
 ### Assignment
 **Due Session #5**  
-1. Project #2 Concept Idea
-2. Reading responses  
+1. [Project #2 Concept Idea](https://github.com/samheckle/networked-media/wiki/Projects#deliverables-1)  
+2. Read and respond to:  
+    * Octavia Butler & Samuel Delany in conversation, [The Value of Literacy](https://www.blackhistory.mit.edu/archive/transcript-octavia-butler-and-samuel-delany-1998)
+    * Wendy Chun, [The Digital Ephemeral](https://arena-attachments.s3.amazonaws.com/14824958/1fa6a1f044fd6eea7bde0f131dc6e268.pdf?1642897047)  
+ 
 
 **Due Session #7**
-1. Project #2
+1. [Project #2](https://github.com/samheckle/networked-media/wiki/Projects#deliverables-1)    
 
 ***
 # Week 3
