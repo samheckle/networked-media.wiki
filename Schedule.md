@@ -33,6 +33,10 @@
 **Overview**  
 * Reading Discussion & In-class Exercise
 * More HTML and CSS intro
+### Class Materials
+* [Slides](https://drive.google.com/file/d/1EKn1z6PKtGpOEX-NerHZ7trlz3aOak9z/view?usp=sharing) 
+* [Discussion Notes](https://docs.google.com/document/d/12a0R_BpQ3pe_JR-OBtwOAn89guGWNDxgzF71mKgtWa4/edit?usp=share_link)  
+* [Intro to CSS](https://github.com/samheckle/networked-media/blob/main/week2/intro_to_css.md)   
 ### Assignment
 **Due Session #5**  
 1. Read and respond:
@@ -46,6 +50,8 @@
 * Review Project #1
 * Intro to DOM
 * Discuss Project #2
+### Class Materials 
+* [Intro to DOM](https://github.com/samheckle/networked-media/blob/main/week2/intro_to_dom.md)  
 ### Assignment
 **Due Session #5**  
 1. [Project #2 Concept Idea](https://github.com/samheckle/networked-media/wiki/Projects#deliverables-1)  
