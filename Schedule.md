@@ -52,6 +52,7 @@
 * Discuss Project #2
 ### Class Materials 
 * [Intro to DOM](https://github.com/samheckle/networked-media/blob/main/week2/intro_to_dom.md)  
+* [Slides](https://drive.google.com/file/d/1GGJ3KsRtPltQBuLHLRnnwUd9RNskNv7y/view?usp=share_link)  
 ### Assignment
 **Due Session #5**  
 1. [Project #2 Concept Idea](https://github.com/samheckle/networked-media/wiki/Projects#deliverables-1)  
