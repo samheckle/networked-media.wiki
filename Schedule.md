@@ -53,6 +53,7 @@
 ### Class Materials 
 * [Intro to DOM](https://github.com/samheckle/networked-media/blob/main/week2/intro_to_dom.md)  
 * [Slides](https://drive.google.com/file/d/1GGJ3KsRtPltQBuLHLRnnwUd9RNskNv7y/view?usp=share_link)  
+* [Code](https://github.com/samheckle/networked-media/tree/main/week2/code-demo-feb-2)  
 ### Assignment
 **Due Session #5**  
 1. [Project #2 Concept Idea](https://github.com/samheckle/networked-media/wiki/Projects#deliverables-1)  
@@ -70,6 +71,8 @@
 **Overview**  
 * Reading Discussion
 * Time in Javascript
+### Class Materials
+* [Intro to Time](https://github.com/samheckle/networked-media/blob/main/week3/intro_to_time.md)  
 ### Assignment
 **Due Session #7**  
 * Work on Project #2! 
