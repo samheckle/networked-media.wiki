@@ -81,6 +81,10 @@
 ## Session 6 02/09/23
 **Overview**  
 * Browser interactivity (mouse & keyboard events)
+### Class Materials
+* [Code](https://github.com/samheckle/networked-media/tree/main/week3/code-demo-feb-9)  
+* [Intro to Events](https://github.com/samheckle/networked-media/blob/main/week3/intro_to_time.md)  
+* [Slides](https://drive.google.com/file/d/1Tu3TlR61HJRbLEWJu_zKtrkkIr6wMHNx/view?usp=share_link)  
 ### Assignment
 **Due Session #7**  
 * Work on Project #2!
