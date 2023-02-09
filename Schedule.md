@@ -73,6 +73,8 @@
 * Time in Javascript
 ### Class Materials
 * [Intro to Time](https://github.com/samheckle/networked-media/blob/main/week3/intro_to_time.md)  
+* [Slides](https://drive.google.com/file/d/1kZbw7YWTYUXfJPqzyCYCGTo-qAFAFf_3/view?usp=share_link)  
+* [Code](https://github.com/samheckle/networked-media/tree/main/week3/code-demo-feb-8)  
 ### Assignment
 **Due Session #7**  
 * Work on Project #2! 
