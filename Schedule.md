@@ -98,6 +98,7 @@
 **Due Session #9**  
 1. Read and respond:
 * Frank Chimero, [The Web’s Grain](https://frankchimero.com/blog/2015/the-webs-grain/)
+* Optional -- Ted Chiang, [ChatGPT Is a Blurry JPEG of the Web](https://www.newyorker.com/tech/annals-of-technology/chatgpt-is-a-blurry-jpeg-of-the-web)  
 ## Session 8 02/16/23
 **Overview**
 * End-to-end design process
