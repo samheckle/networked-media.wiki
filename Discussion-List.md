@@ -24,12 +24,13 @@ No reading assignment.
 # Week 5
 ## Session 9 02/21/23
 * Frank Chimero, [The Web’s Grain](https://frankchimero.com/blog/2015/the-webs-grain/)
+* Optional -- Ted Chiang, [ChatGPT Is a Blurry JPEG of the Web](https://www.newyorker.com/tech/annals-of-technology/chatgpt-is-a-blurry-jpeg-of-the-web)  
 
 ***
 # Week 6
 ## Session 11 02/28/23
 ‼️ Discussion Leads: Anannya & Victoria  
-* American Artist, [Black Gooey Universe](https://unbag.net/end/black-gooey-universe)
+* American Artist, [Black Gooey Universe](https://web.archive.org/web/20220320101557/https://unbag.net/end/black-gooey-universe)
 * Olia Lialina, [Rich User Experience, UX and the Desktopization of War](http://contemporary-home-computing.org/RUE/)
 ## Session 12 03/02/23
 
