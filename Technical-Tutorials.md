@@ -15,4 +15,14 @@
 [Introduction to Time](https://github.com/samheckle/networked-media/blob/main/week3/intro_to_time.md)
 * [Code Demo](https://github.com/samheckle/networked-media/tree/main/week3/code-demo-feb-9)
 
+[Introduction to Servers](https://github.com/samheckle/networked-media/blob/main/week5/intro_to_servers.md)
+* [Code Demo](https://github.com/samheckle/networked-media/tree/main/week5/code-demo-feb-23)
+
+[Introduction to Templates](https://github.com/samheckle/networked-media/blob/main/week5/intro_to_templates.md)
+* [Code Demo](https://github.com/samheckle/networked-media/tree/main/week5/code-demo-feb-23)
+* [Recording](https://nyu.zoom.us/rec/share/_SpU4-R07k72zsF6LlR_085cYhLxQxgHW6huud8tNUSZYFzNFLGOe-Fb7qPBJRto.i-XmbDlDKSZZzSGs?startTime=1677175122000)
+
+[Intro to Post Requests](https://github.com/samheckle/networked-media/blob/main/week6/intro_to_post.md)
+* [Code Demo](https://github.com/samheckle/networked-media/tree/main/week6/code-demo-feb-28)
+* [Recording](https://nyu.zoom.us/rec/share/w-3icM4EMSYjHGkOz3-nnP9SAuHZ6-7MMjDyFrR-rR9uAWea9wl5_R1J6H3bJwLC.Xhu_xTLe2g9ngU6U?startTime=1677607246000)
 
