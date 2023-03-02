@@ -103,6 +103,10 @@
 **Overview**
 * End-to-end design process
 * Grid layouts
+### Class Materials
+* [Slides](https://drive.google.com/file/d/1hMRpeJddklHRSq0ompB8YBM2esM-Tfsl/view?usp=sharing)  
+* [Code](https://github.com/samheckle/networked-media/tree/main/week4/code-demo-feb-16)
+* [On CSS Layouts](https://css-tricks.com/snippets/css/a-guide-to-flexbox/)  
 ### Assignment
 **Due Session #9**
 * Reading responses
@@ -117,6 +121,9 @@
 **Overview**
 * Reading discussion
 * Server Introduction with Node
+### Class Materials
+* [Code](https://github.com/samheckle/networked-media/tree/main/week5/code-demo-feb-21)  
+* [Intro to Server Notes](https://github.com/samheckle/networked-media/blob/main/week5/intro_to_servers.md)  
 ### Assignment
 **Due Session #11**
 1. Read and Respond:
@@ -126,6 +133,10 @@
 **Overview**
 * Discuss community homepage research
 * Express and templating
+### Class Materials
+* [Slides](https://drive.google.com/file/d/1kipQf38-a1MukN42W4f7ng2bwT3vUplU/view?usp=sharing)  
+* [Code](https://github.com/samheckle/networked-media/tree/main/week5/code-demo-feb-23)  
+* [Intro to Templating Notes](https://github.com/samheckle/networked-media/blob/main/week5/intro_to_templates.md)  
 ### Assignment
 **Due Session #11**
 * Reading responses
@@ -139,12 +150,15 @@
 **Overview**
 * Reading discussion
 * Express templates continued
+### Class Materials
+* [Code](https://github.com/samheckle/networked-media/tree/main/week6/code-demo-feb-28)  
+* [Intro to POST Requests Notes](https://github.com/samheckle/networked-media/blob/main/week6/intro_to_post.md)  
 ### Assignment
 **Due Session #13**
 * Work on Project #3!
 ## Session 12 03/02/23
 **Overview**
-* POST requests
+* Finishing up POST requests
 * Project #3 Technical AMA
 ### Assignment
 **Due Session #13**
