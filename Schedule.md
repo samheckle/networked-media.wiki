@@ -160,6 +160,12 @@
 **Overview**
 * Finishing up POST requests
 * Project #3 Technical AMA
+### Class Materials
+* [Code Demo From Class](https://github.com/samheckle/networked-media/tree/main/week6/code-demo-feb-28)  
+* [Code Demo adding delete button and more than one .ejs file](https://github.com/samheckle/networked-media/tree/main/week6/code-demo-multiple-templates)  
+* [CSS Selectors Reference](https://www.w3schools.com/cssref/css_selectors.php)  
+* [CSS Borders Reference](https://www.w3schools.com/css/css_border.asp)  
+* [EJS Template Docs](https://ejs.co/#docs)  
 ### Assignment
 **Due Session #13**
 * Work on Project #3!
