@@ -88,16 +88,16 @@ This is the only exclusively technical assignment in this class, meant for you t
 
 ### Part 1: LOW-TECH Magazine Website (due Monday, March 28th)
 
-Take the [[starter code](https://drive.google.com/file/d/1x4XA7L5roHv8cQN6ZwDdiT1xIs4UPMHu/view?usp=sharing)](https://drive.google.com/file/d/1x4XA7L5roHv8cQN6ZwDdiT1xIs4UPMHu/view?usp=sharing) we used in our class workshop on Monday, March 21st as a template, and add a server to the project, in order to make the user interaction & data management functional. We had already started doing that in our class workshop, you just have to finish it by next Monday. Specifically, your own LOW-TECH Magazine Website should have the following functionality:
+Take the [starter code] we used in our class workshop on Monday, March 21st as a template, and add a server to the project, in order to make the user interaction & data management functional. We had already started doing that in our class workshop, you just have to finish it by next Monday. Specifically, your own LOW-TECH Magazine Website should have the following functionality:
 
 - an index page (located at `/`) which displays a featured article, as well as a grid of other articles. The `ejs` template is provided in the starter code.
 - an article submission page (located at `/submit`), which allows users to submit new content to the website. The `ejs` template is provided in the starter code.
     - each article submission form contains the following fields: `title`, `summary`, `article body`, `is this article featured?`, as well as an `image`. Using your node server and the provided `ejs` templates, you will need to make sure to use all these fields in deciding how to display the articles on the website’s home page.
 - individual article pages for each article, located at `/article/article-id`. The `ejs` template for an article page is provided in the starter code.
-    - You will need to use route parameters in order to implement this page. Check out the `Route parameters` section of the [[Express routes documentation](https://expressjs.com/en/guide/routing.html)](https://expressjs.com/en/guide/routing.html).
+    - You will need to use route parameters in order to implement this page. Check out the `Route parameters` section of the [Express routes documentation](https://expressjs.com/en/guide/routing.html)
     
 
-Upload and run your server onto your Digital Ocean droplet. Make sure to run it on a different port from your midterm project (remember, only one process can run on a port!) Add your link in the [[Project Submission spreadsheet](https://docs.google.com/spreadsheets/d/1Eg17muBAEi13CemHWb_s1Ah6Mcn6MXemjlK8vASCAWM/edit#gid=0)](https://docs.google.com/spreadsheets/d/1Eg17muBAEi13CemHWb_s1Ah6Mcn6MXemjlK8vASCAWM/edit#gid=0).
+Upload and run your server onto your Digital Ocean droplet. Make sure to run it on a different port from your midterm project (remember, only one process can run on a port!) Add your link in the [Project Submission spreadsheet](https://docs.google.com/spreadsheets/d/1b5wyqSqM6RT3UaohVex0EmtGzEbuEe7pPmLKwL871ss/edit#gid=0)
 
 ### Part 2: Permanent Storage (due Monday, April 4th)
 
