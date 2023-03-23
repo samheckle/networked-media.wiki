@@ -86,7 +86,7 @@ Session #13 03/07/23: The project is due, as a website hosted on your Digital Oc
 
 This is the only exclusively technical assignment in this class, meant for you to get more comfortable with server-side programming and using a database. It consists of two parts.
 
-### Part 1: LOW-TECH Magazine Website (due Monday, March 28th)
+### Part 1: LOW-TECH Magazine Website (due Tuesday, March 28th)
 
 Take the [starter code] we used in our class workshop on Monday, March 21st as a template, and add a server to the project, in order to make the user interaction & data management functional. We had already started doing that in our class workshop, you just have to finish it by next Monday. Specifically, your own LOW-TECH Magazine Website should have the following functionality:
 
@@ -99,7 +99,7 @@ Take the [starter code] we used in our class workshop on Monday, March 21st as a
 
 Upload and run your server onto your Digital Ocean droplet. Make sure to run it on a different port from your midterm project (remember, only one process can run on a port!) Add your link in the [Project Submission spreadsheet](https://docs.google.com/spreadsheets/d/1b5wyqSqM6RT3UaohVex0EmtGzEbuEe7pPmLKwL871ss/edit#gid=0)
 
-### Part 2: Permanent Storage (due Monday, April 4th)
+### Part 2: Permanent Storage (due Tuesday, April 4th)
 
 This assignment is all about getting comfortable with databases. You have two options:
 
