@@ -1,28 +1,46 @@
 [Introduction to HTML](https://github.com/samheckle/networked-media/blob/main/week1/intro_to_html.md)
 * [Code Demo](https://github.com/samheckle/networked-media/tree/main/week1/code-demo-jan-26)
 
+***
+
 [Web Hosting on Digital Ocean](https://github.com/samheckle/networked-media/blob/main/week1/web_hosting_digital_ocean.md)
 
+***
 [Introduction to CSS](https://github.com/samheckle/networked-media/blob/main/week2/intro_to_css.md)
 * [Code Demo](https://github.com/samheckle/networked-media/tree/main/week2/code-demo-jan-31)
 
+***
 [Introduction to the DOM](https://github.com/samheckle/networked-media/blob/main/week2/intro_to_dom.md)
 * [Code Demo](https://github.com/samheckle/networked-media/tree/main/week2/code-demo-feb-2)
 
+***
 [Introduction to Events](https://github.com/samheckle/networked-media/blob/main/week3/intro_to_events.md)
 * [Code Demo](https://github.com/samheckle/networked-media/tree/main/week3/code-demo-feb-8)
 
+***
 [Introduction to Time](https://github.com/samheckle/networked-media/blob/main/week3/intro_to_time.md)
 * [Code Demo](https://github.com/samheckle/networked-media/tree/main/week3/code-demo-feb-9)
 
+***
 [Introduction to Servers](https://github.com/samheckle/networked-media/blob/main/week5/intro_to_servers.md)
 * [Code Demo](https://github.com/samheckle/networked-media/tree/main/week5/code-demo-feb-23)
 
+***
 [Introduction to Templates](https://github.com/samheckle/networked-media/blob/main/week5/intro_to_templates.md)
 * [Code Demo](https://github.com/samheckle/networked-media/tree/main/week5/code-demo-feb-23)
 * [Recording](https://nyu.zoom.us/rec/share/_SpU4-R07k72zsF6LlR_085cYhLxQxgHW6huud8tNUSZYFzNFLGOe-Fb7qPBJRto.i-XmbDlDKSZZzSGs?startTime=1677175122000)
 
+***
 [Intro to Post Requests](https://github.com/samheckle/networked-media/blob/main/week6/intro_to_post.md)
 * [Code Demo](https://github.com/samheckle/networked-media/tree/main/week6/code-demo-feb-28)
 * [Recording](https://nyu.zoom.us/rec/share/w-3icM4EMSYjHGkOz3-nnP9SAuHZ6-7MMjDyFrR-rR9uAWea9wl5_R1J6H3bJwLC.Xhu_xTLe2g9ngU6U?startTime=1677607246000)
+
+***
+[Intro to Databases](https://github.com/samheckle/networked-media/blob/main/week9/intro_to_databases.md)  
+* [Demo Mar 23 - First Database Introduction with insert and find](https://github.com/samheckle/networked-media/tree/main/week8/code-demo-mar-23)  
+* [Demo Mar 28 - Continue Database with findOne and remove](https://github.com/samheckle/networked-media/blob/main/week9/code-demo-mar-23%20copy/server.js)  
+    * [Recording](https://nyu.zoom.us/rec/play/cwEOfoh4DrNl_mMt6HG_MYwhKUF-M1L9ASvfYR_kBDOHQT5lHGTrHstAaPevMG2m79DttnMRFRLbkPQO.6hAcEJfJSbjDxVX1?continueMode=true)  
+* [Demo Mar 30 - More Database with update](https://github.com/samheckle/networked-media/blob/main/week9/code-demo-mar-30/server.js)  
+    * [Recording Part 1: $inc number in nedb update](https://nyu.zoom.us/rec/play/uZ768QGugvdG9A8nIhmqT7Ee-7OgqfHxa62Ver-dSorkvwwcK5Nsnm0BcNpJDe95EQm08hJLWJN4-3zq.4INyvvmkNrFOj13g?continueMode=true)  
+
 
