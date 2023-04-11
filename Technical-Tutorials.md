@@ -43,4 +43,10 @@
 * [Demo Mar 30 - More Database with update](https://github.com/samheckle/networked-media/blob/main/week9/code-demo-mar-30/server.js)  
     * [Recording Part 1: $inc number in nedb update](https://nyu.zoom.us/rec/play/uZ768QGugvdG9A8nIhmqT7Ee-7OgqfHxa62Ver-dSorkvwwcK5Nsnm0BcNpJDe95EQm08hJLWJN4-3zq.4INyvvmkNrFOj13g?continueMode=true)  
 
+***
+[Intro to Cookies Notes](https://github.com/samheckle/networked-media/blob/main/week10/intro_to_cookies.md)  
+* [Demo Apr 4 - Cookie Introduction](https://github.com/samheckle/networked-media/tree/main/week10/code-demo-apr-4)  
+* [Demo April 6 - User Authentication with Login + Registration](https://github.com/samheckle/networked-media/tree/main/week10/code-demo-apr-6)
+    * [Recording](https://nyu.zoom.us/rec/share/ICqd3G3dL9G7eipjFjeX-h8kx0n3KqbLMZIVRT7wOdtVHVoktz8arWo5EKZDhwVY.wcSQ3-WjO349mewx?startTime=1680798137000)
+
 
