@@ -259,8 +259,11 @@
 * Shoshana Zuboff, [The Age of Surveillance Capitalism, Chapter 1](https://arena-attachments.s3.amazonaws.com/16000558/ca7ec9746b00ffe28db50d0278a6a72c.pdf?1649627612)
 ## Session 22 04/13/23
 **Overview**
-* Ajax?? Maybe??
-* Project #5 Idea Share
+* AJAX & fetch
+### Class Materials
+* [Slides](https://docs.google.com/presentation/d/1pyi6vrtKclq-CSgH5Hewp0xQOXqEeuPlR10VXSI4ADs/edit?usp=share_link)  
+* [Starter Code](https://github.com/samheckle/networked-media/tree/main/week11/4-13-template)  
+* [Code Demo](https://github.com/samheckle/networked-media/tree/main/week11/code-demo-4-13)  
 ### Assignment
 **Due Session #23**
 * Reading Responses
@@ -274,6 +277,9 @@
 **Overview**
 * Reading Discussion
 * OMDB API
+### Class Materials
+* [Starter Code](https://drive.google.com/file/d/1svb03irSOTYnx027R6HDbDjeqM57MNox/view?usp=share_link)  
+* [Slides](https://docs.google.com/presentation/d/1T5EXIJmZfVaCfLj-Vcu2DEZoGMtejqEyQmuX_m4KZEI/edit?usp=share_link)  
 ### Assignment
 **Due Session #25**
 * Everest Pipkin, [I Know a Place](https://pioneerworks.org/broadcast/i-know-a-place-pipkin)
