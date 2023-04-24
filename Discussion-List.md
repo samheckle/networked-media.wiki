@@ -56,7 +56,7 @@ No reading assignment.
 ***
 # Week 10
 ## Session 19 04/04/23
-‼️ Discussion Leads: Kline & Vania  
+‼️ Discussion Leads: Kline & Shiva  
 * Nicole Starosielski, [The Undersea Network](https://blogs.commons.georgetown.edu/engl-711-fall2017/files/2017/08/The-Undersea-Network_Starosielski.pdf) (excerpt)
 * Ingrid Burrington, [Effortless Slippage](https://www.e-flux.com/architecture/dimensions-of-citizenship/178279/effortless-slippage/)
 * Ingrid Burrington, [Seeing Networks in New York City](http://seeingnetworks.in/nyc/) (website, optional)
@@ -72,14 +72,14 @@ No reading assignment.
 ***
 # Week 12
 ## Session 23 04/18/23
-‼️ Discussion Leads: Shiva, Edward & Anna  
+‼️ Discussion Leads: Edward & Anna  
 * Richard Barbrook and Andy Cameron, [The Californian Ideology](https://arena-attachments.s3.amazonaws.com/14592114/c5f597590707072ee524f5c252faf4c6.pdf?1641475747) (excerpt)
 * Shoshana Zuboff, [The Age of Surveillance Capitalism, Chapter 1](https://arena-attachments.s3.amazonaws.com/16000558/ca7ec9746b00ffe28db50d0278a6a72c.pdf?1649627612)
 
 ***
 # Week 13
 ## Session 25 04/25/23
-‼️ Discussion Leads: Chloe, Shihao, & Meggie  
+‼️ Discussion Leads: Chloe & Shihao
 * Everest Pipkin, [I Know a Place](https://pioneerworks.org/broadcast/i-know-a-place-pipkin)
 * Gabriel Nicholas, [The Crypto Family Farm](https://logicmag.io/bodies/the-crypto-family-farm/)
 * Moxie Marlinspike, [My First Impressions of Web3](https://moxie.org/2022/01/07/web3-first-impressions.html)
