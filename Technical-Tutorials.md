@@ -48,8 +48,14 @@
 * [Demo Apr 4 - Cookie Introduction](https://github.com/samheckle/networked-media/tree/main/week10/code-demo-apr-4)  
 * [Demo April 6 - User Authentication with Login + Registration](https://github.com/samheckle/networked-media/tree/main/week10/code-demo-apr-6)
     * [Recording](https://nyu.zoom.us/rec/share/2wAkzj-J3Jueame2wxEDQx4Y6WxSFy27-zXD21upyfa09rFRoqrW1muVaD8AseCo.M-x8ueAEwVMkYyy4)
+* [Demo April 11 - Finished Authentication](https://github.com/samheckle/networked-media/tree/main/week11/code-demo-apr-6)
 
 ***
-* [Recording](https://nyu.zoom.us/rec/share/8vg0mqlNVdA-Tq1k-6Mz8eqXaYpDE9qZaA9PS1bk5mbTD5JNQ2yUQ9kQ9Aojf1hN.pnx2-LOOcAH1Mw09)
+Asynchronous Requests - AJAX & fetch
+* [Demo April 13 - Starter Intro to AJAX & fetch](https://github.com/samheckle/networked-media/tree/main/week11/4-13-template)  
+* [Demo April 13 - Complete Intro to AJAX & fetch](https://github.com/samheckle/networked-media/tree/main/week11/code-demo-4-13)  
+    * [Recording](https://nyu.zoom.us/rec/share/FPKJEPL3-ZYsP6YSWyDwpaHi9ikSWXDwvwGHxOFvi1su3I1yxcVahGySmp895YBP.1as_cOjYG61ozMUK)  
+* [Demo April 18 - Starter External API Requests](https://github.com/samheckle/networked-media/tree/main/week12/4-18-template)  
+* [Demo April 18 - Complete External API Requests](https://github.com/samheckle/networked-media/tree/main/week12/4-18-complete)  
 
 
