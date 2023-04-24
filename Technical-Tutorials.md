@@ -41,12 +41,15 @@
 * [Demo Mar 28 - Continue Database with findOne and remove](https://github.com/samheckle/networked-media/blob/main/week9/code-demo-mar-23%20copy/server.js)  
     * [Recording](https://nyu.zoom.us/rec/play/cwEOfoh4DrNl_mMt6HG_MYwhKUF-M1L9ASvfYR_kBDOHQT5lHGTrHstAaPevMG2m79DttnMRFRLbkPQO.6hAcEJfJSbjDxVX1?continueMode=true)  
 * [Demo Mar 30 - More Database with update](https://github.com/samheckle/networked-media/blob/main/week9/code-demo-mar-30/server.js)  
-    * [Recording Part 1: $inc number in nedb update](https://nyu.zoom.us/rec/play/uZ768QGugvdG9A8nIhmqT7Ee-7OgqfHxa62Ver-dSorkvwwcK5Nsnm0BcNpJDe95EQm08hJLWJN4-3zq.4INyvvmkNrFOj13g?continueMode=true)  
+    * [Recording Part 1: $inc number in nedb update](https://nyu.zoom.us/rec/share/QEUDHUiO-w0CQ6vuW65eVWiVsOBmDdLiJCthZvNBpUKj-adfO2-wbw3UU-QaxNxo.J0-a4WkLdy2nTb3Z)  
 
 ***
 [Intro to Cookies Notes](https://github.com/samheckle/networked-media/blob/main/week10/intro_to_cookies.md)  
 * [Demo Apr 4 - Cookie Introduction](https://github.com/samheckle/networked-media/tree/main/week10/code-demo-apr-4)  
 * [Demo April 6 - User Authentication with Login + Registration](https://github.com/samheckle/networked-media/tree/main/week10/code-demo-apr-6)
-    * [Recording](https://nyu.zoom.us/rec/share/ICqd3G3dL9G7eipjFjeX-h8kx0n3KqbLMZIVRT7wOdtVHVoktz8arWo5EKZDhwVY.wcSQ3-WjO349mewx?startTime=1680798137000)
+    * [Recording](https://nyu.zoom.us/rec/share/2wAkzj-J3Jueame2wxEDQx4Y6WxSFy27-zXD21upyfa09rFRoqrW1muVaD8AseCo.M-x8ueAEwVMkYyy4)
+
+***
+* [Recording](https://nyu.zoom.us/rec/share/8vg0mqlNVdA-Tq1k-6Mz8eqXaYpDE9qZaA9PS1bk5mbTD5JNQ2yUQ9kQ9Aojf1hN.pnx2-LOOcAH1Mw09)
 
 
