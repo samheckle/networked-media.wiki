@@ -130,7 +130,7 @@ Session #22 04/13/23: Choose your starting prompt, and come up with a concept fo
     
 Session #24 04/20/23: Come up with a design for your website. Use a digital tool or pen and paper to create your **site map** and **wireframes.** Use a digital tool (Figma, Google Slides, Canva, Miro, etc.) to turn your wireframes into higher fidelity visual designs for your site. You should design each page your website will have, in order to fully focus on the implementation over the following weeks.
     
-Session #27 05/02/23: The project is due, as a website hosted on your Digital Ocean server. We will have our in-class final presentations on *Wednesday, May 4th* and *Monday, May 9th*. *Students who presented their midterms during the first session (on Monday, March 7th) get priority in choosing their preferred date for the final presentation.*
+Session #27 05/04/23: The project is due, as a website hosted on your Digital Ocean server. We will have our in-class final presentations on *Tuesday May 2 and Thursday May 4*. *Students who presented their midterms during the first session (on Monday, March 7th) get priority in choosing their preferred date for the final presentation.*
     
 
 ---
